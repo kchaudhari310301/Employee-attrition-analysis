@@ -1,0 +1,6 @@
+Download the dataset from Kaggle and place it here:
+
+Dataset: IBM HR Analytics Employee Attrition
+Link: https://www.kaggle.com/datasets/pavansubhasht/ibm-hr-analytics-attrition-dataset
+
+Save the file as: HR_Employee_Attrition.csv

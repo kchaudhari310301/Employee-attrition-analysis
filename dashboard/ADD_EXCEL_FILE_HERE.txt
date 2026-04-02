@@ -1,0 +1,8 @@
+Place your Excel dashboard file here after building it.
+
+Suggested pivot tables to create from HR_Employee_Attrition_Cleaned.csv:
+1. Attrition count by Department
+2. Attrition rate by Salary Band (Low / Mid / High)
+3. Attrition by Age Group (Under 30 / 30-40 / Over 40)
+4. Attrition by Tenure Bucket (0-2 yrs / 3-5 yrs / 6-10 yrs / 10+ yrs)
+5. Overtime (Yes/No) vs Attrition count
